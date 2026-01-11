@@ -1,0 +1,1 @@
+import{_ as r}from"./_plugin-vue_export-helper-DlAUqK2U.js";import{a as e,i as a,H as s}from"./app-CLcyJZfi.js";const t={};function c(o,n){return a(),e("img",s({src:"/images/logo.png",alt:"Rayyij Logo"},o.$attrs),null,16)}const p=r(t,[["render",c]]);export{p as A};
